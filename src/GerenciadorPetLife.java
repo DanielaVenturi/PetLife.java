@@ -24,9 +24,20 @@ public class GerenciadorPetLife {
         salvarDados();
     }
 
-    public void cadastrarCuidado(Cuidado cuidado) {
+    public boolean cadastrarCuidado(Cuidado cuidado) {
+
+        Animal animal = buscarAnimalPorId(cuidado.getIdAnimal());
+
+        if (animal == null) {
+            return false;
+        }
+
         cuidados.add(cuidado);
+        animal.adicionarCuidado(cuidado);
+
         salvarDados();
+
+        return true;
     }
 
     public List<Animal> listarAnimais() {
@@ -41,6 +52,17 @@ public class GerenciadorPetLife {
         return cuidados;
     }
 
+    public Animal buscarAnimalPorId(int id) {
+
+        for (Animal animal : animais) {
+
+            if (animal.getId() == id) {
+                return animal;
+            }
+        }
+
+        return null;
+    }
     private void salvarDados() {
         ArquivoDados.salvar("animais.dat", animais);
         ArquivoDados.salvar("tutores.dat", tutores);
