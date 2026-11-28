@@ -19,7 +19,8 @@ public class Main {
             System.out.println("5 - Listar animais");
             System.out.println("6 - Cadastrar cuidado");
             System.out.println("7 - Listar cuidados");
-            System.out.println("8 - Sair");
+            System.out.println("8 - Vincular animal a tutor");
+            System.out.println("9 -Sair");
             System.out.print("Escolha uma opção: ");
 
             opcao = scanner.nextInt();
@@ -158,6 +159,21 @@ public class Main {
 
                     break;
                 case 8:
+                    System.out.print("ID do tutor: ");
+                    int idTutorVinculo = scanner.nextInt();
+                    scanner.nextLine();
+
+                    System.out.print("ID do animal: ");
+                    int idAnimalVinculo = scanner.nextInt();
+                    scanner.nextLine();
+
+                    if (gerenciador.vincularAnimalAoTutor(idTutorVinculo, idAnimalVinculo)) {
+                        System.out.println("Animal vinculado ao tutor com sucesso!");
+                    } else {
+                        System.out.println("Tutor ou animal não encontrado!");
+                    }
+                    break;
+                case 9:
                     System.out.println("Encerrando o Pet Life...");
                     break;
 
@@ -165,7 +181,7 @@ public class Main {
                     System.out.println("Opção inválida!");
             }
 
-        } while (opcao != 8);
+        } while (opcao != 9);
 
         scanner.close();
     }
