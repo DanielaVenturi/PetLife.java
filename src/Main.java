@@ -17,7 +17,8 @@ public class Main {
             System.out.println("3 - Cadastrar gato");
             System.out.println("4 - Listar tutores");
             System.out.println("5 - Listar animais");
-            System.out.println("6 - Sair");
+            System.out.println("6 - Cadastrar cuidado");
+            System.out.println("7 - Sair");
             System.out.print("Escolha uma opção: ");
 
             opcao = scanner.nextInt();
@@ -115,6 +116,36 @@ public class Main {
                     break;
 
                 case 6:
+                    System.out.print("ID do animal: ");
+                    int idAnimal = scanner.nextInt();
+                    scanner.nextLine();
+
+                    System.out.print("Tipo de cuidado (Vacina, Consulta, Medicamento): ");
+                    String tipo = scanner.nextLine();
+
+                    System.out.print("Descrição: ");
+                    String descricao = scanner.nextLine();
+
+                    System.out.print("Data (DD/MM/AAAA): ");
+                    String data = scanner.nextLine();
+
+                    System.out.print("ID do cuidado: ");
+                    int idCuidado = scanner.nextInt();
+                    scanner.nextLine();
+
+                    Cuidado cuidado = new Cuidado(
+                            idCuidado, idAnimal, tipo, descricao, data
+                    );
+
+                    if (gerenciador.cadastrarCuidado(cuidado)) {
+                        System.out.println("Cuidado cadastrado com sucesso!");
+                    } else {
+                        System.out.println("Animal não encontrado!");
+                    }
+
+                    break;
+
+                case 7:
                     System.out.println("Encerrando o Pet Life...");
                     break;
 
@@ -122,7 +153,7 @@ public class Main {
                     System.out.println("Opção inválida!");
             }
 
-        } while (opcao != 6);
+        }  while (opcao != 7);
 
         scanner.close();
     }
