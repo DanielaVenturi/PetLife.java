@@ -1,5 +1,5 @@
 
-public abstract class Animal {
+public abstract class Animal implements Identificavel {
 
     private int id;
     private String nome;

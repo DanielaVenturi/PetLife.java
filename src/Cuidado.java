@@ -1,5 +1,5 @@
 
-public class Cuidado {
+public class Cuidado implements Identificavel {
 
     private int id;
     private int idAnimal;

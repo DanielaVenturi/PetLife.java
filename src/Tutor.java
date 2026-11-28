@@ -1,10 +1,12 @@
-
-public class Tutor {
+import java.util.ArrayList;
+import java.util.List;
+public class Tutor implements Identificavel {
 
     private int id;
     private String nome;
     private String telefone;
     private String email;
+    private List<Animal> animais = new ArrayList<>();
 
     public Tutor(int id, String nome, String telefone, String email) {
         this.id = id;
@@ -47,5 +49,12 @@ public class Tutor {
                 "\nNome: " + nome +
                 "\nTelefone: " + telefone +
                 "\nEmail: " + email;
+    }
+    public void adicionarAnimal(Animal animal) {
+        animais.add(animal);
+    }
+
+    public List<Animal> getAnimais() {
+        return animais;
     }
 }
