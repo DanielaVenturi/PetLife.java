@@ -21,8 +21,8 @@ public class Main {
             System.out.println("7 - Listar cuidados");
             System.out.println("8 - Vincular animal a tutor");
             System.out.println("9 - Listar animais de um tutor");
-            System.out.print("10 - Editar Animal ");
-            System.out.println(" 11 -Sair");
+            System.out.println("10 - Editar Animal ");
+            System.out.println("11 -Sair");
             System.out.print("Escolha uma opção: ");
             opcao = scanner.nextInt();
             scanner.nextLine();
