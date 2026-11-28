@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.List;
-public abstract class Animal implements Identificavel {
+import java.io.Serializable;
+
+public abstract class Animal implements Identificavel, Serializable {
 
     private int id;
     private String nome;

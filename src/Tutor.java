@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.util.List;
-public class Tutor implements Identificavel {
+import java.io.Serializable;
+
+public class Tutor implements Identificavel, Serializable {
 
     private int id;
     private String nome;

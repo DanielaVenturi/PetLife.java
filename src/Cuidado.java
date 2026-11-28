@@ -1,5 +1,7 @@
 
-public class Cuidado implements Identificavel {
+import java.io.Serializable;
+
+public class Cuidado implements Identificavel, Serializable {
 
     private int id;
     private int idAnimal;
