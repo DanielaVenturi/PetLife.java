@@ -18,7 +18,8 @@ public class Main {
             System.out.println("4 - Listar tutores");
             System.out.println("5 - Listar animais");
             System.out.println("6 - Cadastrar cuidado");
-            System.out.println("7 - Sair");
+            System.out.println("7 - Listar cuidados");
+            System.out.println("8 - Sair");
             System.out.print("Escolha uma opção: ");
 
             opcao = scanner.nextInt();
@@ -144,8 +145,19 @@ public class Main {
                     }
 
                     break;
-
                 case 7:
+                    System.out.println("\n===== CUIDADOS CADASTRADOS =====");
+
+                    if (gerenciador.listarCuidados().isEmpty()) {
+                        System.out.println("Nenhum cuidado cadastrado.");
+                    } else {
+                        for (Cuidado c : gerenciador.listarCuidados()) {
+                            System.out.println("\n" + c);
+                        }
+                    }
+
+                    break;
+                case 8:
                     System.out.println("Encerrando o Pet Life...");
                     break;
 
@@ -153,7 +165,7 @@ public class Main {
                     System.out.println("Opção inválida!");
             }
 
-        }  while (opcao != 7);
+        } while (opcao != 8);
 
         scanner.close();
     }
