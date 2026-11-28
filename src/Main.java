@@ -20,10 +20,10 @@ public class Main {
             System.out.println("6 - Cadastrar cuidado");
             System.out.println("7 - Listar cuidados");
             System.out.println("8 - Vincular animal a tutor");
-            System.out.println("9 -Sair");
-            System.out.println("10 - Listar animais de um tutor");
+            System.out.println("9 - Listar animais de um tutor");
+            System.out.print("10 - Editar Animal");
+            System.out.println("11 -Sair");
             System.out.print("Escolha uma opção: ");
-
             opcao = scanner.nextInt();
             scanner.nextLine();
 
@@ -175,9 +175,6 @@ public class Main {
                     }
                     break;
                 case 9:
-                    System.out.println("Encerrando o Pet Life...");
-                    break;
-                case 10:
                     System.out.print("Digite o ID do tutor: ");
                     int idTutorConsulta = scanner.nextInt();
                     scanner.nextLine();
@@ -194,11 +191,35 @@ public class Main {
                         }
                     }
                     break;
+                case 10:
+                    System.out.print("Digite o ID do animal que deseja editar: ");
+                    int idAnimalEditar = scanner.nextInt();
+                    scanner.nextLine();
+
+                    System.out.print("Novo nome: ");
+                    String novoNome = scanner.nextLine();
+
+                    System.out.print("Nova raça: ");
+                    String novaRaca = scanner.nextLine();
+
+                    System.out.print("Nova idade: ");
+                    int novaIdade = scanner.nextInt();
+                    scanner.nextLine();
+
+                    if (gerenciador.atualizarAnimal(idAnimalEditar, novoNome, novaRaca, novaIdade)) {
+                        System.out.println("Animal atualizado com sucesso!");
+                    } else {
+                        System.out.println("Animal não encontrado!");
+                    }
+                    break;
+                case 11:
+                    System.out.println("Encerrando o Pet Life...");
+                    break;
                 default:
                     System.out.println("Opção inválida!");
             }
 
-        } while (opcao != 9);
+        } while (opcao != 10);
 
         scanner.close();
     }

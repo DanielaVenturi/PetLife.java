@@ -104,6 +104,22 @@ public class GerenciadorPetLife {
 
         return new ArrayList<>();
     }
+    public boolean atualizarAnimal(int id, String novoNome, String novaRaca, int novaIdade) {
+
+        Animal animalEncontrado = buscarAnimalPorId(id);
+
+        if (animalEncontrado == null) {
+            return false;
+        }
+
+        animalEncontrado.setNome(novoNome);
+        animalEncontrado.setRaca(novaRaca);
+        animalEncontrado.setIdade(novaIdade);
+
+        salvarDados();
+
+        return true;
+    }
 
     private void salvarDados() {
         ArquivoDados.salvar("animais.dat", animais);
