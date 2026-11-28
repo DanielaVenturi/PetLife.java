@@ -1,4 +1,6 @@
-
+// Classe responsável por gerenciar as operações do sistema.
+// Realiza cadastros, consultas, alterações e relacionamentos entre os objetos.
+// Também utiliza a classe ArquivoDados para salvar as informações.
 import java.util.ArrayList;
 import java.util.List;
 

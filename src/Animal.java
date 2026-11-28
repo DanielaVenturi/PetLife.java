@@ -1,3 +1,6 @@
+// Classe abstrata que representa um animal.
+// Guarda as informações principais e os cuidados de cada animal.
+// Serve como classe base para Cachorro e Gato.
 import java.util.ArrayList;
 import java.util.List;
 import java.io.Serializable;

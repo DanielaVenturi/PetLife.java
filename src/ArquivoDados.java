@@ -1,4 +1,5 @@
-
+// Classe responsável por salvar e carregar os dados do sistema em arquivos.
+// Utiliza serialização para manter as informações mesmo após fechar o programa.
 import java.io.*;
 import java.util.ArrayList;
 import java.util.List;

@@ -1,4 +1,5 @@
-
+// Classe que representa os cuidados realizados nos animais.
+// Armazena informações como tipo, descrição, data e identificação do animal.
 import java.io.Serializable;
 
 public class Cuidado implements Identificavel, Serializable {

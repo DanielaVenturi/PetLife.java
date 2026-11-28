@@ -1,4 +1,5 @@
-
+// Classe principal do Pet Life.
+// Apresenta o menu no terminal e permite que o usuário utilize as funcionalidades do sistema.
 import java.util.Scanner;
 import java.util.List;
 public class Main {
