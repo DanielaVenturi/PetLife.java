@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentação do Sistema - Pet Life</title>
+  <style>
+    :root {
+      --pink: #e9a9c2;
+      --pink-dark: #a94f76;
+      --pink-light: #fff0f5;
+      --text: #49343d;
+      --muted: #806b75;
+      --line: #f0d5e0;
+      --bg: #fff7fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 36px 18px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    .document {
+      width: 100%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 58px 68px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(130, 65, 90, .09);
+    }
+    header {
+      text-align: center;
+      padding-bottom: 30px;
+      margin-bottom: 34px;
+      border-bottom: 2px solid var(--line);
+    }
+    .paw { font-size: 38px; margin-bottom: 8px; }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--pink-dark);
+      font-size: 30px;
+      letter-spacing: .5px;
+    }
+    .university { color: var(--muted); font-size: 15px; }
+    .project-info {
+      margin-top: 24px;
+      padding: 18px 22px;
+      background: var(--pink-light);
+      border-radius: 10px;
+      text-align: left;
+      font-size: 14px;
+    }
+    .project-info p { margin: 5px 0; }
+    section { margin: 30px 0; }
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      color: var(--pink-dark);
+      font-size: 21px;
+      border-bottom: 1px solid var(--line);
+    }
+    p { margin: 0 0 13px; text-align: justify; }
+    .requirement {
+      margin: 14px 0;
+      padding: 14px 18px;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--pink);
+      border-radius: 7px;
+      background: #fffafb;
+    }
+    .requirement strong { color: var(--pink-dark); }
+    .repo {
+      display: inline-block;
+      overflow-wrap: anywhere;
+      color: var(--pink-dark);
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .repo:hover { text-decoration: underline; }
+    footer {
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      body { padding: 12px; }
+      .document { padding: 30px 22px; border-radius: 9px; }
+      h1 { font-size: 25px; }
+      h2 { font-size: 19px; }
+    }
+    @media print {
+      body { padding: 0; background: #fff; }
+      .document { max-width: none; padding: 22mm; box-shadow: none; border-radius: 0; }
+      .requirement { break-inside: avoid; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <main class="document">
+    <header>
+      <div class="paw" aria-hidden="true">🐾</div>
+      <h1>SISTEMA – PET LIFE</h1>
+      <div class="university">Universidade da Região de Joinville – UNIVILLE</div>
+      <div class="project-info">
+        <p><strong>Projeto:</strong> Pet Life</p>
+        <p><strong>Desenvolvido por:</strong> Daniela Venturi, Ayme Adna e Carolina Vitória de Brum</p>
+        <p><strong>Disciplina:</strong> Programação Orientada a Objetos</p>
+        <p><strong>Cursos:</strong> Engenharia de Software e Sistemas de Informação</p>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Nome do projeto</h2>
+      <p><strong>Pet Life – Sistema de Gerenciamento de Animais de Estimação.</strong></p>
+    </section>
+
+    <section>
+      <h2>2. Tema escolhido</h2>
+      <p>O tema escolhido é o gerenciamento de animais de estimação, tutores e cuidados relacionados aos pets. O sistema está voltado à organização e ao armazenamento de informações de cachorros, gatos e seus respectivos tutores, permitindo um controle mais prático dos dados.</p>
+    </section>
+
+    <section>
+      <h2>3. Descrição do problema</h2>
+      <p>Muitas pessoas possuem animais de estimação e precisam organizar informações relacionadas aos seus pets, como dados de identificação, informações dos tutores e cuidados realizados.</p>
+      <p>Quando essas informações são armazenadas manualmente ou em diferentes locais, pode haver dificuldade para consultar, atualizar e manter os dados organizados.</p>
+      <p>Diante disso, surgiu a proposta do Pet Life, um sistema que busca facilitar o gerenciamento dessas informações, centralizando os dados dos tutores, animais e cuidados em uma única aplicação.</p>
+    </section>
+
+    <section>
+      <h2>4. Objetivo do sistema</h2>
+      <p>O objetivo do Pet Life é desenvolver uma aplicação que permita cadastrar, consultar, listar e editar informações de tutores e animais de estimação, além de registrar os cuidados realizados.</p>
+      <p>O sistema busca facilitar a organização dos dados, permitir a associação entre animais e seus respectivos tutores e garantir que as informações cadastradas permaneçam armazenadas mesmo após o encerramento do programa.</p>
+      <p>Além disso, o projeto tem como finalidade aplicar os conceitos de Programação Orientada a Objetos utilizando a linguagem Java.</p>
+    </section>
+
+    <section>
+      <h2>5. Requisitos funcionais</h2>
+      <p>Os requisitos funcionais descrevem as funcionalidades que o sistema deverá disponibilizar aos usuários.</p>
+
+      <div class="requirement"><strong>RF01 – Cadastro de tutores:</strong> O sistema deverá permitir o cadastro de tutores, armazenando suas informações para consultas futuras.</div>
+      <div class="requirement"><strong>RF02 – Cadastro de animais:</strong> O sistema deverá permitir o cadastro de animais de estimação, incluindo cachorros e gatos, registrando suas respectivas informações.</div>
+      <div class="requirement"><strong>RF03 – Associação de animais aos tutores:</strong> O sistema deverá permitir vincular cada animal cadastrado ao seu respectivo tutor.</div>
+      <div class="requirement"><strong>RF04 – Listagem de tutores:</strong> O sistema deverá disponibilizar uma funcionalidade para consultar e listar todos os tutores cadastrados.</div>
+      <div class="requirement"><strong>RF05 – Listagem de animais:</strong> O sistema deverá permitir visualizar os animais cadastrados, apresentando suas informações.</div>
+      <div class="requirement"><strong>RF06 – Cadastro de cuidados:</strong> O sistema deverá permitir registrar cuidados relacionados aos animais de estimação.</div>
+      <div class="requirement"><strong>RF07 – Consulta de animais por tutor:</strong> O sistema deverá permitir consultar quais animais estão associados a determinado tutor.</div>
+      <div class="requirement"><strong>RF08 – Edição de dados dos animais:</strong> O sistema deverá permitir alterar informações de animais que já estejam cadastrados.</div>
+      <div class="requirement"><strong>RF09 – Listagem de cuidados:</strong> O sistema deverá permitir consultar os cuidados registrados.</div>
+      <div class="requirement"><strong>RF10 – Armazenamento de informações:</strong> O sistema deverá salvar os dados de tutores, animais e cuidados em arquivos, permitindo recuperar as informações quando o programa for executado novamente.</div>
+    </section>
+
+    <section>
+      <h2>6. Link do repositório</h2>
+      <p>O código-fonte do projeto Pet Life está disponível no GitHub, permitindo acessar os arquivos e acompanhar o desenvolvimento do sistema.</p>
+      <p><strong>Repositório:</strong> <a class="repo" href="https://github.com/DanielaVenturi/PetLife.java.git" target="_blank" rel="noopener noreferrer">https://github.com/DanielaVenturi/PetLife.java.git</a></p>
+    </section>
+
+    <footer>
+      Universidade da Região de Joinville – UNIVILLE<br>
+      Desenvolvido por Daniela Venturi, Ayme Adna e Carolina Vitória de Brum.
+    </footer>
+  </main>
+</body>
+</html>
