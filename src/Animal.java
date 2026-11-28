@@ -1,4 +1,5 @@
-
+import java.util.ArrayList;
+import java.util.List;
 public abstract class Animal implements Identificavel {
 
     private int id;
@@ -6,6 +7,7 @@ public abstract class Animal implements Identificavel {
     private String especie;
     private String raca;
     private int idade;
+    private List<Cuidado> cuidados = new ArrayList<>();
 
     public Animal(int id, String nome, String especie, String raca, int idade) {
         this.id = id;
@@ -61,4 +63,11 @@ public abstract class Animal implements Identificavel {
                 "\nIdade: " + idade + " anos";
     }
     public abstract String emitirSom();
+    public void adicionarCuidado(Cuidado cuidado) {
+        cuidados.add(cuidado);
+    }
+
+    public List<Cuidado> getCuidados() {
+        return cuidados;
+    }
 }
