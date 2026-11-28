@@ -63,6 +63,37 @@ public class GerenciadorPetLife {
 
         return null;
     }
+
+    public boolean vincularAnimalAoTutor(int idTutor, int idAnimal) {
+
+        Tutor tutorEncontrado = null;
+        Animal animalEncontrado = null;
+
+        for (Tutor tutor : tutores) {
+            if (tutor.getId() == idTutor) {
+                tutorEncontrado = tutor;
+                break;
+            }
+        }
+
+        for (Animal animal : animais) {
+            if (animal.getId() == idAnimal) {
+                animalEncontrado = animal;
+                break;
+            }
+        }
+
+        if (tutorEncontrado == null || animalEncontrado == null) {
+            return false;
+        }
+
+        tutorEncontrado.adicionarAnimal(animalEncontrado);
+
+        salvarDados();
+
+        return true;
+    }
+
     private void salvarDados() {
         ArquivoDados.salvar("animais.dat", animais);
         ArquivoDados.salvar("tutores.dat", tutores);
