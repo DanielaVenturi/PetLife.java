@@ -1,6 +1,6 @@
 
 import java.util.Scanner;
-
+import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
@@ -21,6 +21,7 @@ public class Main {
             System.out.println("7 - Listar cuidados");
             System.out.println("8 - Vincular animal a tutor");
             System.out.println("9 -Sair");
+            System.out.println("10 - Listar animais de um tutor");
             System.out.print("Escolha uma opção: ");
 
             opcao = scanner.nextInt();
@@ -176,7 +177,23 @@ public class Main {
                 case 9:
                     System.out.println("Encerrando o Pet Life...");
                     break;
+                case 10:
+                    System.out.print("Digite o ID do tutor: ");
+                    int idTutorConsulta = scanner.nextInt();
+                    scanner.nextLine();
 
+                    List<Animal> animaisDoTutor = gerenciador.listarAnimaisDoTutor(idTutorConsulta);
+
+                    if (animaisDoTutor.isEmpty()) {
+                        System.out.println("Nenhum animal encontrado para esse tutor.");
+                    } else {
+                        System.out.println("\n--- ANIMAIS DO TUTOR ---");
+
+                        for (Animal animal : animaisDoTutor) {
+                            System.out.println(animal);
+                        }
+                    }
+                    break;
                 default:
                     System.out.println("Opção inválida!");
             }

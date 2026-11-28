@@ -94,6 +94,17 @@ public class GerenciadorPetLife {
         return true;
     }
 
+    public List<Animal> listarAnimaisDoTutor(int idTutor) {
+
+        for (Tutor tutor : tutores) {
+            if (tutor.getId() == idTutor) {
+                return tutor.getAnimais();
+            }
+        }
+
+        return new ArrayList<>();
+    }
+
     private void salvarDados() {
         ArquivoDados.salvar("animais.dat", animais);
         ArquivoDados.salvar("tutores.dat", tutores);
